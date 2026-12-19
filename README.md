@@ -100,3 +100,28 @@ OpenCore development team and the Hackintosh community.
 This project is provided for educational and experimental purposes. Use it at your own risk.
 
 Apple, macOS and related trademarks belong to Apple Inc.
+
+## Hardware Screenshots
+
+The following screenshots show the hardware recognized and working under macOS Tahoe 26.7.4.
+
+### System Overview
+
+![Dell Latitude 7400 - macOS Tahoe](General.png)
+
+### Wi-Fi
+
+![Broadcom BCM4360 Wi-Fi working](WiFi-sin-datos-de-red.png)
+
+- Driver: AirPort_BrcmNIC
+- PHY Mode: 802.11ac
+- Connection: Wi-Fi
+
+### Bluetooth
+
+![Broadcom BCM20702B0 Bluetooth working](Bluetooth.png)
+
+- Chipset: BCM20702B0
+- Firmware: v150 c9317
+- Status: Enabled
+- Transport: USB
